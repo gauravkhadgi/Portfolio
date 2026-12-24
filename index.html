@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gaurav Khadgi</title>
-<meta name="description" content="Gaurav's personal website.">
+<meta name="description" content="Gaurav Khadgi, an engineer from India working at VRC Plastomould in Nagpur.">
 <link rel="canonical" href="https://gauravkhadgi.com/">
 <meta name="theme-color" content="#f4eddd">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,9 +12,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Libre+Caslon+Condensed:wght@700&display=swap">
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;align-items:center;background:#f4eddd;color:#13243a;font:400 clamp(17px,1.35vw,22px)/1.55 "Instrument Sans","Helvetica Neue",Arial,sans-serif}
+body{margin:0;overflow-x:clip;background:#f4eddd;color:#13243a;font:400 clamp(17px,1.35vw,22px)/1.55 "Instrument Sans","Helvetica Neue",Arial,sans-serif}
 /* --w is the photo's width; the name and hair are placed from it, so they always line up */
-main{--w:47vw;position:relative;width:100%;height:min(100vh,62.6vw);height:min(100svh,62.6vw);min-height:38vw;overflow:hidden}
+/* 1. hello */
+.open{min-height:100vh;min-height:100svh;display:grid;align-items:center}
+.hero{--w:47vw;position:relative;width:100%;height:min(100vh,62.6vw);height:min(100svh,62.6vw);min-height:38vw;overflow:clip}
 .pic{position:absolute;top:0;right:0;width:var(--w);aspect-ratio:3/4}
 .pic img{position:absolute;display:block}
 .photo{inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 3.5%,rgba(0,0,0,0.035) 7.0%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.210) 14.0%,rgba(0,0,0,0.347) 17.5%,rgba(0,0,0,0.500) 21.0%,rgba(0,0,0,0.653) 24.5%,rgba(0,0,0,0.790) 28.0%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.965) 35.0%,rgba(0,0,0,0.995) 38.5%,rgba(0,0,0,1.000) 42.0%);mask-image:linear-gradient(to right,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 3.5%,rgba(0,0,0,0.035) 7.0%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.210) 14.0%,rgba(0,0,0,0.347) 17.5%,rgba(0,0,0,0.500) 21.0%,rgba(0,0,0,0.653) 24.5%,rgba(0,0,0,0.790) 28.0%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.965) 35.0%,rgba(0,0,0,0.995) 38.5%,rgba(0,0,0,1.000) 42.0%)}
@@ -27,33 +29,122 @@ a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weig
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid #13243a;outline-offset:4px}
 @media(max-aspect-ratio:8/5) and (min-aspect-ratio:1001/1000){
- body{align-items:start}
+ .open{align-items:start;min-height:0}
  .photo{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 3.5%,rgba(0,0,0,0.035) 7.0%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.210) 14.0%,rgba(0,0,0,0.347) 17.5%,rgba(0,0,0,0.500) 21.0%,rgba(0,0,0,0.653) 24.5%,rgba(0,0,0,0.790) 28.0%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.965) 35.0%,rgba(0,0,0,0.995) 38.5%,rgba(0,0,0,1.000) 42.0%),linear-gradient(to top,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 2.0%,rgba(0,0,0,0.035) 4.0%,rgba(0,0,0,0.104) 6.0%,rgba(0,0,0,0.210) 8.0%,rgba(0,0,0,0.347) 10.0%,rgba(0,0,0,0.500) 12.0%,rgba(0,0,0,0.653) 14.0%,rgba(0,0,0,0.790) 16.0%,rgba(0,0,0,0.896) 18.0%,rgba(0,0,0,0.965) 20.0%,rgba(0,0,0,0.995) 22.0%,rgba(0,0,0,1.000) 24.0%);mask-image:linear-gradient(to right,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 3.5%,rgba(0,0,0,0.035) 7.0%,rgba(0,0,0,0.104) 10.5%,rgba(0,0,0,0.210) 14.0%,rgba(0,0,0,0.347) 17.5%,rgba(0,0,0,0.500) 21.0%,rgba(0,0,0,0.653) 24.5%,rgba(0,0,0,0.790) 28.0%,rgba(0,0,0,0.896) 31.5%,rgba(0,0,0,0.965) 35.0%,rgba(0,0,0,0.995) 38.5%,rgba(0,0,0,1.000) 42.0%),linear-gradient(to top,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 2.0%,rgba(0,0,0,0.035) 4.0%,rgba(0,0,0,0.104) 6.0%,rgba(0,0,0,0.210) 8.0%,rgba(0,0,0,0.347) 10.0%,rgba(0,0,0,0.500) 12.0%,rgba(0,0,0,0.653) 14.0%,rgba(0,0,0,0.790) 16.0%,rgba(0,0,0,0.896) 18.0%,rgba(0,0,0,0.965) 20.0%,rgba(0,0,0,0.995) 22.0%,rgba(0,0,0,1.000) 24.0%);-webkit-mask-composite:source-in;mask-composite:intersect}
 }
 @media(max-aspect-ratio:1/1){
- body{align-items:start}
- main{--w:100vw;height:auto;overflow:clip}
+ .open{align-items:start;min-height:0}
+ .hero{--w:100vw;height:auto;overflow:clip}
  .pic{position:relative}
  .photo{-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 2.0%,rgba(0,0,0,0.035) 4.0%,rgba(0,0,0,0.104) 6.0%,rgba(0,0,0,0.210) 8.0%,rgba(0,0,0,0.347) 10.0%,rgba(0,0,0,0.500) 12.0%,rgba(0,0,0,0.653) 14.0%,rgba(0,0,0,0.790) 16.0%,rgba(0,0,0,0.896) 18.0%,rgba(0,0,0,0.965) 20.0%,rgba(0,0,0,0.995) 22.0%,rgba(0,0,0,1.000) 24.0%);mask-image:linear-gradient(to top,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.005) 2.0%,rgba(0,0,0,0.035) 4.0%,rgba(0,0,0,0.104) 6.0%,rgba(0,0,0,0.210) 8.0%,rgba(0,0,0,0.347) 10.0%,rgba(0,0,0,0.500) 12.0%,rgba(0,0,0,0.653) 14.0%,rgba(0,0,0,0.790) 16.0%,rgba(0,0,0,0.896) 18.0%,rgba(0,0,0,0.965) 20.0%,rgba(0,0,0,0.995) 22.0%,rgba(0,0,0,1.000) 24.0%)}
  h1{right:50%;transform:translate(50%,-93%);font-size:15vw}
  .hello{position:static;width:auto;max-width:34ch;padding:26px 22px 30px}
 }
+/* the photo melts into the next scene */
+.hero::after{content:"";position:absolute;right:-2px;width:calc(var(--w) + 2px);bottom:0;height:26%;background:linear-gradient(#f4eddd00,#f4eddd59 40%,#f4edddc7 70%,#f4eddd 94%);pointer-events:none}
+.hello{z-index:1}
+/* 2-5. one thought per screen */
+html{scroll-behavior:smooth}
+h2{margin:0;font:700 clamp(3.4rem,9.6vw,13rem)/.98 "Libre Caslon Condensed",Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
+section:not(.open){box-sizing:border-box;padding:9vw 7.8vw}
+section:not(.open) p{max-width:34ch;margin-top:1.6em;font-size:clamp(18px,1.5vw,25px)}
+section.now p{margin-top:2.3em}
+.now{position:relative;z-index:2;margin-top:-2px;background:#f4eddd;min-height:100vh;min-height:100svh;display:grid;align-content:center}
+.now h2{max-width:13ch}
+.before{min-height:92vh;min-height:92svh;display:grid;grid-template-columns:34.2vw 1fr;align-content:center}
+.before>div+div{margin-top:20vw}
+.next{min-height:100vh;min-height:100svh;display:grid;align-content:center;background:#13243a;color:#f4eddd}
+.next h2{margin-left:16.2vw;max-width:none;font-size:clamp(3.2rem,8vw,11rem)}
+.bye{min-height:78vh;min-height:78svh;display:grid;grid-template-columns:16.2vw 1fr;align-items:center}
+.bye img{display:block;width:min(140px,11.5vw);height:auto}
+.bye h2{font-size:clamp(3.4rem,8vw,11rem)}
+.bye nav{margin-top:1.4rem}
+section.bye .sign{margin-top:3.2rem;font:700 clamp(24px,2vw,34px)/1 "Libre Caslon Condensed",Georgia,serif}
+/* links: a hairline that thickens */
+a{position:relative;text-decoration:none}
+a::after{content:"";position:absolute;left:0;right:0;bottom:8px;border-bottom:2px solid;transform:scaleY(.5);transform-origin:bottom;transition:transform .18s ease-out}
+@media(hover:hover){a:hover::after{transform:scaleY(1)}}
+@media(max-aspect-ratio:1/1){
+ section:not(.open){padding:7rem 22px}
+ .now{min-height:84vh;min-height:84svh}
+ .before{grid-template-columns:1fr;min-height:0}
+ .before>div+div{margin-top:6rem}
+ h2,.next h2,.bye h2{font-size:15.2vw}
+ .hero::after{content:none}
+ .next h2{margin-left:0;font-size:14vw}
+ .bye{grid-template-columns:1fr;gap:2.5rem;align-content:center}
+ .bye img{width:112px}
+ .bye h2{font-size:14vw}
+}
+/* motion: the photo never moves; only his name does, behind his hair */
+@media screen and (prefers-reduced-motion:no-preference){
+ .js h1 span{display:inline-block;opacity:0;translate:0 calc(var(--w)*.045)}
+ .js.go h1 span{opacity:1;translate:0 0;transition:translate 1.2s cubic-bezier(.16,1,.3,1) .1s,opacity .6s .1s}
+ .js .hello>*{opacity:0;translate:0 12px}
+ .js.go .hello>*{opacity:1;translate:0 0;transition:translate .8s cubic-bezier(.16,1,.3,1) .6s,opacity .8s .6s}
+ .js.go .hello>nav{transition-delay:.72s}
+ .js section:not(.open) h2{clip-path:inset(-10% -5% 110% -5%);translate:0 .35em;transition:clip-path 1s cubic-bezier(.2,.7,.2,1),translate 1s cubic-bezier(.2,.7,.2,1)}
+ .js section:not(.open) p,.js .bye nav,.js .bye img{opacity:0;transition:opacity .9s .35s}
+ .js section.in:not(.before)>h2,.js .before>.in h2,.js .bye.in h2{clip-path:inset(-10% -5% -20% -5%);translate:0 0}
+ .js section.in:not(.before) p,.js .before>.in p,.js .bye.in nav,.js .bye.in img{opacity:1}
+ @supports (animation-timeline:scroll()){
+  h1{animation:sink linear both;animation-timeline:scroll(root);animation-range:0 30svh}
+  @keyframes sink{to{translate:0 calc(var(--w)*.075)}}
+ }
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <main>
+<section class="open"><div class="hero">
   <div class="pic">
     <img class="photo" src="images/gaurav.jpg?v=2" width="1500" height="2000" alt="Gaurav in glasses, a checked shirt and a cream scarf with a red woven pattern, looking out over the hills">
-    <h1>Hi, I’m Gaurav.</h1>
+    <h1><span>Hi, I’m Gaurav.</span></h1>
     <img class="hair" src="images/hair.webp?v=2" alt="">
   </div>
   <div class="hello">
     <p>I like tennis, chess and exploring new ideas.</p>
     <nav aria-label="Links">
-      <a href="https://www.instagram.com/gauravkhadgi3799/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.linkedin.com/in/gaurav-khadgi/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#now">About me</a>
+      <a href="https://www.instagram.com/gauravkhadgi3799/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">Instagram</a>
+      <a href="https://www.linkedin.com/in/gaurav-khadgi/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a>
     </nav>
   </div>
+</div></section>
+
+<section class="now" id="now">
+  <h2>I work where things get made.</h2>
+  <p>At VRC Plastomould in Nagpur, India, we make injection-moulded plastic parts.</p>
+</section>
+
+<section class="before">
+  <div><h2>Pune.</h2><p>A bachelor’s in civil engineering, at College of Engineering Pune.</p></div>
+  <div><h2>Warwick.</h2><p>A master’s in engineering business management at the University of Warwick, England, as a WMG Excellence Scholar.</p></div>
+</section>
+
+<section class="next">
+  <h2>I want small factories to run like the best ones.</h2>
+</section>
+
+<section class="bye">
+  <img src="images/scarf.jpg" width="280" height="350" alt="">
+  <div><h2>Come and say hello.</h2>
+    <nav aria-label="Contact">
+      <a href="https://www.instagram.com/gauravkhadgi3799/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">Instagram</a>
+      <a href="https://www.linkedin.com/in/gaurav-khadgi/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a>
+    </nav>
+    <p class="sign">Gaurav Khadgi</p></div>
+</section>
 </main>
+<script>
+{
+const root=document.documentElement,go=()=>root.classList.add('go');
+Promise.race([Promise.all([document.fonts.load('700 1em "Libre Caslon Condensed"'),document.querySelector('.hair').decode()]),new Promise(r=>setTimeout(r,1200))]).then(go,go);
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{rootMargin:'0px 0px -30% 0px'});
+document.querySelectorAll('section:not(.open),.before>div').forEach(x=>seen.observe(x));
+}
+</script>
 </body>
 </html>
